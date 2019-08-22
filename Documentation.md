@@ -1,2 +1,0 @@
-## Getting started
-### Viewing JVMs
