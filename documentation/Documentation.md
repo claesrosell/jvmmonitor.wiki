@@ -1,3 +1,3 @@
 ## Getting started
 ### Viewing JVMs
-![Test](images/jvm_explorer.png)
+[[images/jvm_explorer.png]
