@@ -5,7 +5,7 @@ JVM Monitor would be useful to quickly inspect Java applications without prepari
 
 If further deep analysis is needed, you may use other tools (e.g.  TPTP,  Memory Analyzer) as a next step.
 
-
+[[images/domain.png]]
 
 ## License
 JVM Monitor is free open source software distributed under Eclipse Public License v1.0 (EPL).
